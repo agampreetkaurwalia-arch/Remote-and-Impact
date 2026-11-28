@@ -1,5 +1,6 @@
 Company,Status,Error / limitation,Careers
 Arkency,ERROR,careers: HTTPError: HTTP Error 404: Not Found,https://arkency.com/careers
+Automattic,ERROR,greenhouse: HTTPError: HTTP Error 404: Not Found; careers: HTTPError: HTTP Error 500: Internal Server Error,https://job-boards.greenhouse.io/automatticcareers
 Buffer,NEEDS_ADAPTER,No readable job listings. ,https://buffer.com/journey
 Float,NEEDS_ADAPTER,No readable job listings. ,https://www.float.com/careers
 Ghost,NEEDS_ADAPTER,No readable job listings. ,https://careers.ghost.org/

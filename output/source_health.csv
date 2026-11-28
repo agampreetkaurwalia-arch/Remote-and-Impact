@@ -1,7 +1,7 @@
 Company,Status,Adapter,Jobs found,24h matching jobs,Error / limitation,Careers,Matching role titles,Matching India/global location,Matching with usable timestamp
 Appcues,EMPTY,lever,0,0,ATS listing returned zero published jobs,https://jobs.lever.co/appcues-2,0,0,0
 Arkency,ERROR,website,0,0,careers: HTTPError: HTTP Error 404: Not Found,https://arkency.com/careers,0,0,0
-Automattic,OK,greenhouse,6,0,,https://job-boards.greenhouse.io/automatticcareers,0,0,0
+Automattic,ERROR,greenhouse,0,0,greenhouse: HTTPError: HTTP Error 404: Not Found; careers: HTTPError: HTTP Error 500: Internal Server Error,https://job-boards.greenhouse.io/automatticcareers,0,0,0
 Awesome Motive,OK,discovered workable:awesomemotive,3,0,,https://awesomemotive.com/careers/,0,0,0
 Buffer,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://buffer.com/journey,0,0,0
 Chili Piper,OK,ashby,4,0,,https://jobs.ashbyhq.com/chilipiper,0,0,0
