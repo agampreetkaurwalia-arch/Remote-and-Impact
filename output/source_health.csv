@@ -15,7 +15,7 @@ GitLab,DEGRADED,greenhouse,244,0,20 candidate detail requests skipped (12 per-bo
 Groove,ERROR,website,0,0,careers: HTTPError: HTTP Error 404: Not Found,https://www.groovehq.com/careers,0,0,0
 Kinsta,OK,lever,3,0,,https://jobs.lever.co/kinsta,0,0,0
 Kit,OK,ashby,9,0,,https://jobs.ashbyhq.com/kit,0,0,0
-John Snow Labs,OK,smartrecruiters,10,0,,https://careers.smartrecruiters.com/JohnSnowLabs,1,0,0
+John Snow Labs,OK,smartrecruiters,11,0,,https://careers.smartrecruiters.com/JohnSnowLabs,1,0,0
 Liveblocks,ERROR,website,0,0,careers: HTTPError: HTTP Error 404: Not Found,https://join.team/liveblocks,0,0,0
 Mailbird,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://careers.getmailbird.com/,0,0,0
 MailerLite,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://www.mailerlite.com/jobs,0,0,0
