@@ -28,7 +28,7 @@ Pitch,OK,discovered workable:pitch-software,2,0,,https://pitch.com/jobs,0,0,0
 Plus,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://plusai.com/careers,0,0,0
 Podia,ERROR,website,0,0,careers: HTTPError: HTTP Error 404: Not Found,https://www.podia.com/careers,0,0,0
 Remote,EMPTY,greenhouse,0,0,ATS listing returned zero published jobs,https://job-boards.greenhouse.io/remotecom,0,0,0
-SafetyWing,OK,pinpoint,5,1,,https://safetywing.pinpointhq.com/en,2,2,2
+SafetyWing,OK,pinpoint,5,0,,https://safetywing.pinpointhq.com/en,2,2,2
 ScaleMath,OK,discovered ashby:scalemath,4,0,,https://scalemath.com/careers/,0,0,0
 Scalerrs,NEEDS_ADAPTER,website,0,0,"2 job detail links visible, but no usable postings/dates. ",https://www.scalerrs.co/careers,0,0,0
 Shogun,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://getshogun.com/careers,0,0,0
@@ -38,7 +38,7 @@ Sporty Group,OK,greenhouse,31,0,,https://job-boards.greenhouse.io/sportygroup,2,
 Springworks,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://springworks.goodfit.so/,0,0,0
 Storylane,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://www.storylane.io/careers,0,0,0
 TestGorilla,OK,discovered ashby:testgorilla,3,0,,https://www.testgorilla.com/careers/,0,0,0
-The Shelf,NEEDS_ADAPTER,website,0,0,"2 job detail links visible, but no usable postings/dates. ",https://www.theshelf.com/careers,0,0,0
+The Shelf,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://www.theshelf.com/careers,0,0,0
 tl;dv,ERROR,website,0,0,careers: HTTPError: HTTP Error 404: Not Found,https://tldv.io/careers/,0,0,0
 Toggl,NEEDS_ADAPTER,website,0,0,No readable job listings. ashby: HTTPError: HTTP Error 404: Not Found,https://jobs.ashbyhq.com/toggl,0,0,0
 Tortuga,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://www.tortugabackpacks.com/pages/jobs,0,0,0
