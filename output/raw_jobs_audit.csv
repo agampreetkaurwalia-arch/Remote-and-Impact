@@ -12,6 +12,7 @@ Constructor,7c513040-14cb-415b-8f77-dc07965177b7,Enterprise Account Executive,Re
 Constructor,657f1cfc-30c0-4612-8604-f0d881567f16,LATAM Account Director,Remote,Remote,2026-05-26T20:23:05.419+00:00,last_published,https://jobs.ashbyhq.com/constructor/657f1cfc-30c0-4612-8604-f0d881567f16,ashby
 Constructor,4faaf6fd-272f-41ed-85e9-960b7d610a0b,Senior Product Designer,Remote - EMEA,Remote,2026-06-02T18:19:31.622+00:00,last_published,https://jobs.ashbyhq.com/constructor/4faaf6fd-272f-41ed-85e9-960b7d610a0b,ashby
 Constructor,4e7cfde4-c2ba-4251-b95f-7bcf9793984a,BackEnd Engineer: Experiments,Remote,Remote,2026-07-06T09:37:50.756+00:00,last_published,https://jobs.ashbyhq.com/constructor/4e7cfde4-c2ba-4251-b95f-7bcf9793984a,ashby
+Constructor,518174b1-6910-4ad1-8993-0e47a2c06d70,Sales Development Representative EMEA (German),Remote - EMEA; Remote - Germany,Remote,2026-12-09T10:02:46.379+00:00,last_published,https://jobs.ashbyhq.com/constructor/518174b1-6910-4ad1-8993-0e47a2c06d70,ashby
 Constructor,1d5e4b81-96ec-4eb8-9f44-7c0402f8aa62,Director of Product Marketing,Remote; Remote - United States; Remote - EMEA,Remote,2026-07-23T09:40:34.289+00:00,last_published,https://jobs.ashbyhq.com/constructor/1d5e4b81-96ec-4eb8-9f44-7c0402f8aa62,ashby
 Constructor,fe2b4f29-b0d8-4944-bf3a-89596746a9c9,Platform Engineer: Platform Enablement,Remote,Remote,2026-08-10T13:45:44.405+00:00,last_published,https://jobs.ashbyhq.com/constructor/fe2b4f29-b0d8-4944-bf3a-89596746a9c9,ashby
 Constructor,7fc52756-e035-4d86-9963-335f44b4a61e,Technical Project Manager (EMEA),Remote; Remote - Spain; Remote - EMEA; Remote - Portugal,Remote,2026-10-23T00:39:33.358+00:00,last_published,https://jobs.ashbyhq.com/constructor/7fc52756-e035-4d86-9963-335f44b4a61e,ashby
@@ -58,7 +59,6 @@ DuckDuckGo,0d35215d-e067-4713-83bc-2bec485cca20,Senior Strategic Finance Manager
 DuckDuckGo,f8570953-8ea3-4955-bfbf-dd67a56df5f5,"Director, Paid Marketing - Subscription (US Remote)",United States (Remote),Remote,2026-10-19T10:35:17.642+00:00,last_published,https://jobs.ashbyhq.com/duck-duck-go/f8570953-8ea3-4955-bfbf-dd67a56df5f5,ashby
 DuckDuckGo,bee59aed-f5d9-4539-8a01-2204a170246a,Procurement Advisory Services (contract) ,United States (Remote),Remote,2026-11-11T22:14:33.437+00:00,last_published,https://jobs.ashbyhq.com/duck-duck-go/bee59aed-f5d9-4539-8a01-2204a170246a,ashby
 DuckDuckGo,e55784bf-25e8-46fc-9d71-22bf9608d5ad,"Senior Legal Counsel, Privacy ",United States (Remote),Remote,2026-12-02T12:44:23.918+00:00,last_published,https://jobs.ashbyhq.com/duck-duck-go/e55784bf-25e8-46fc-9d71-22bf9608d5ad,ashby
-GitLab,8955474002,Associate Backend Engineer,"Remote, United Kingdom",,2026-12-08T19:03:42-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8955474002,greenhouse
 GitLab,8771512002,"Backend Engineer, GitLab Orbit","Remote, Canada; Remote, United States",,2026-10-23T18:47:07-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8771512002,greenhouse
 GitLab,8962191002,"Backend Engineer (Go), Primitives: Workflow Engine","Remote, United Kingdom",,2026-12-01T04:32:27-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8962191002,greenhouse
 GitLab,8704363002,"Backend Engineer (Python),AI Engineering: Agent Foundations","Remote, Canada; Remote, Poland; Remote, United Kingdom",,2026-08-19T09:38:27-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8704363002,greenhouse
@@ -66,8 +66,8 @@ GitLab,8940898002,"Backend Engineer (Ruby), AI Engineering: AI Catalog ","Remote
 GitLab,8922427002,"Backend Engineer, Source Code: Repository Services (Ruby) ","Remote, Canada",,2026-10-29T15:54:13-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8922427002,greenhouse
 GitLab,8912709002,"BackendEngineer, Source Code: Repository Services (Ruby)","Remote, United Kingdom",,2026-10-29T14:56:06-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8912709002,greenhouse
 GitLab,8935315002,"Backend Engineer, Trusted Agentic Development","Remote, Poland",,2026-12-03T12:15:11-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8935315002,greenhouse
-GitLab,8532272002,Business Development Representative ,"Remote, North America",,2026-05-01T11:27:22-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8532272002,greenhouse
 GitLab,8532274002,Business Development Representative ,"Remote, Ireland; Remote, Spain; Remote, United Kingdom",,2026-05-01T11:28:37-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8532274002,greenhouse
+GitLab,8532272002,Business Development Representative ,"Remote, North America",,2026-05-01T11:27:22-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8532272002,greenhouse
 GitLab,8959549002,"Business Development Representative, Australia	","Remote, Australia",,2026-11-25T00:15:42-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8959549002,greenhouse
 GitLab,8950909002,"Business Development Representative, Japan",Remote,,2026-11-23T21:05:22-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8950909002,greenhouse
 GitLab,8932282002,"Business Development Representative, SLED - West","Remote, United States",,2026-11-09T13:21:43-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8932282002,greenhouse
@@ -117,12 +117,12 @@ GitLab,8928552002,"Executive Assistant, Office of the CFO","Remote, United State
 GitLab,8940703002,"Executive Assistant, Office of the CTO ","Remote, Canada; Remote, United States",,2026-11-18T19:55:09-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8940703002,greenhouse
 GitLab,8948559002,"Executive Assistant, Product and Marketing","Remote, Canada; Remote, United States",,2026-11-19T13:52:07-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8948559002,greenhouse
 GitLab,8884627002,Field CTO ,"Remote, Australia; Remote, Singapore",,2026-10-19T17:55:25-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8884627002,greenhouse
-GitLab,8698330002,"Fullsatck Engineer (Typescript), AI Engineering: Duo Client SDK","Remote, Canada",,2026-08-20T21:22:41-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8698330002,greenhouse
+GitLab,8698330002,"Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK","Remote, Canada",,2026-08-20T21:22:41-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8698330002,greenhouse
 GitLab,8968064002,Incident & Escalation Lead- Enterprise Customers   ,"Remote, Australia",,2026-12-06T23:15:15-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8968064002,greenhouse
-GitLab,8955470002,Intermediate Backend Engineer,"Remote, United Kingdom",,2026-12-08T19:03:01-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8955470002,greenhouse
-GitLab,8973111002,Intermediate Backend Engineer,"Remote, United Kingdom",,2026-12-08T19:02:28-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8973111002,greenhouse
 GitLab,8952867002,Intermediate Backend Engineer,"Remote, Canada; Remote, United States",,2026-12-08T16:24:49-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8952867002,greenhouse
+GitLab,8973111002,Intermediate Backend Engineer,"Remote, United Kingdom",,2026-12-08T19:02:28-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8973111002,greenhouse
 GitLab,8955478002,Intermediate Backend Engineer,"Remote, Poland",,2026-12-08T19:03:15-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8955478002,greenhouse
+GitLab,8955470002,Intermediate Backend Engineer,"Remote, United Kingdom",,2026-12-08T19:03:01-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8955470002,greenhouse
 GitLab,8950620002,"Intermediate Backend Engineer, Abuse Engineering","Remote, Canada",,2026-11-30T12:46:47-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8950620002,greenhouse
 GitLab,8773028002,"Intermediate Backend Engineer, Pipeline Authoring","Remote, Poland",,2026-09-09T10:16:04-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8773028002,greenhouse
 GitLab,8890971002,"Intermediate Backend Engineer , Security Factory","Bangalore, India",,2026-11-04T14:15:55-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8890971002,greenhouse
@@ -161,8 +161,8 @@ GitLab,8927630002,"Principal Security GRC Manager, Legal Assurance (USA)","Remot
 GitLab,8731718002,Principal Security Researcher,"Remote, Canada; Remote, Israel; Remote, United Kingdom; Remote, United States",,2026-09-05T13:47:29-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8731718002,greenhouse
 GitLab,8642786002,Principal Strategic Sourcing Lead - Technology,"Remote, United States",,2026-08-10T13:48:11-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8642786002,greenhouse
 GitLab,8693068002,Principal Technical Program Manager,"Remote, Canada; Remote, United States",,2026-08-25T17:56:15-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8693068002,greenhouse
-GitLab,8957093002,"Professional Services, Program Manager","Remote, Canada",,2026-11-20T14:05:59-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8957093002,greenhouse
 GitLab,8929468002,"Professional Services, Program Manager","Remote, United States",,2026-11-06T16:28:11-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8929468002,greenhouse
+GitLab,8957093002,"Professional Services, Program Manager","Remote, Canada",,2026-11-20T14:05:59-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8957093002,greenhouse
 GitLab,8961873002,"Professional Services Technical Architect, EMEA","Remote, France; Remote, Spain",,2026-12-02T05:45:56-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8961873002,greenhouse
 GitLab,8957054002,Professional Services Technical Architect - West,"Remote, Canada",,2026-11-20T13:54:40-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8957054002,greenhouse
 GitLab,8857335002,Professional Services Technical Architect - West ,"Remote, United States",,2026-09-30T14:29:11-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8857335002,greenhouse
@@ -170,6 +170,7 @@ GitLab,8891730002,"Public Sector Account Executive, Canada - Local Governments",
 GitLab,8814596002,Public Sector Enablement Lead,"Remote, United States",,2026-09-17T14:40:53-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8814596002,greenhouse
 GitLab,8876823002,Public Sector Strategic Account Executive - Brazil,"Remote, Brazil",,2026-10-16T20:41:24-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8876823002,greenhouse
 GitLab,8737840002,"Public Sector Strategic Account Executive, DoW","Remote, United States",,2026-09-10T09:26:22-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8737840002,greenhouse
+GitLab,8970804002,Quality Assurance Engineer,"Bangalore, India",,2026-12-09T05:42:50-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8970804002,greenhouse
 GitLab,8912969002,"Recruiter, GTM (EMEA)","Remote Ireland; Remote, Netherlands; Remote, United Kingdom",,2026-11-03T15:54:55-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8912969002,greenhouse
 GitLab,8912848002,"Recruiter, R&D (AMER)","Remote, Canada; Remote, United States",,2026-11-03T15:47:43-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8912848002,greenhouse
 GitLab,8956660002,"Recruiter, R&D (APJ)","Bangalore, India",,2026-11-24T12:24:14-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8956660002,greenhouse
@@ -220,12 +221,11 @@ GitLab,8974092002,"Senior Program Manager, Enterprise Technology & AI","Remote, 
 GitLab,8957653002,"Senior Recruiter, Product","Remote, United States",,2026-12-01T11:37:54-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8957653002,greenhouse
 GitLab,8945990002,"Senior Recruiter, Public Sector GTM","Remote, United States",,2026-11-18T20:54:18-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8945990002,greenhouse
 GitLab,8957660002,"Senior Recruiter, Security","Remote, United States",,2026-12-01T11:39:53-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8957660002,greenhouse
-GitLab,8846304002,Senior Security Risk Engineer,"Remote, Canada; Remote, United States",,2026-09-29T17:07:54-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8846304002,greenhouse
 GitLab,8738179002,"Senior Software Engineer, Security Factory: Code Security","Remote, Canada; Remote, United States",,2026-10-09T20:31:32-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8738179002,greenhouse
 GitLab,8878486002,"Senior Software Engineer, SSCS : Authentication","Bangalore, India",,2026-10-15T01:04:24-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8878486002,greenhouse
-GitLab,8731996002,Senior Solutions Architect,"Bangalore, India",,2026-09-08T23:13:13-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8731996002,greenhouse
-GitLab,8783485002,Senior Solutions Architect,"Remote, South Korea",,2026-09-08T22:58:54-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8783485002,greenhouse
 GitLab,8968272002,Senior Solutions Architect,"Remote, Germany",,2026-12-04T06:48:06-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8968272002,greenhouse
+GitLab,8783485002,Senior Solutions Architect,"Remote, South Korea",,2026-09-08T22:58:54-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8783485002,greenhouse
+GitLab,8731996002,Senior Solutions Architect,"Bangalore, India",,2026-09-08T23:13:13-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8731996002,greenhouse
 GitLab,8880947002,Senior Solutions Architect ,"Remote, Singapore",,2026-10-21T22:59:14-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8880947002,greenhouse
 GitLab,8906915002,Senior Solutions Architect - East Enterprise team,"Remote, United States",,2026-10-27T11:52:43-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8906915002,greenhouse
 GitLab,8890389002,Senior Solutions Architect - Japan,"Remote, Japan",,2026-10-21T22:47:13-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8890389002,greenhouse
@@ -235,12 +235,12 @@ GitLab,8970755002,Senior Solutions Architect - PL,"Remote, Poland",,2026-12-03T1
 GitLab,8627768002,Senior Solutions Architect (Singapore) ,"Remote, Singapore",,2026-08-17T02:24:31-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8627768002,greenhouse
 GitLab,8970747002,Senior Solutions Architect - SWE,"Remote, Sweden",,2026-12-03T14:08:58-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8970747002,greenhouse
 GitLab,8826637002,Senior Solutions Architect- Sydney ,"Remote, Australia",,2026-09-29T23:01:20-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8826637002,greenhouse
+GitLab,8973240002,"Senior Staff SRE, Architecture Engineering: Hosted Runners","Remote, Canada",,2026-12-04T16:52:30-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8973240002,greenhouse
 GitLab,8932489002,"Senior Staff SRE, Architecture Engineering: Hosted Runners","Remote, United States",,2026-11-17T15:40:35-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8932489002,greenhouse
 GitLab,8973239002,"Senior Staff SRE, Architecture Engineering: Hosted Runners","Remote, United Kingdom",,2026-12-04T16:51:42-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8973239002,greenhouse
-GitLab,8973240002,"Senior Staff SRE, Architecture Engineering: Hosted Runners","Remote, Canada",,2026-12-04T16:52:30-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8973240002,greenhouse
 GitLab,8742248002,Senior Strategic Account Executive - California ,"Remote, United States",,2026-08-26T14:40:24-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8742248002,greenhouse
-GitLab,8692880002,Senior Support Engineer,"Remote, South Korea",,2026-08-18T11:27:32-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8692880002,greenhouse
 GitLab,8692874002,Senior Support Engineer,"Bangalore, India",,2026-08-18T05:16:27-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8692874002,greenhouse
+GitLab,8692880002,Senior Support Engineer,"Remote, South Korea",,2026-08-18T11:27:32-04:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8692880002,greenhouse
 GitLab,8949468002,Senior TA Operations Specialist,"Remote, United States",,2026-11-23T18:25:08-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8949468002,greenhouse
 GitLab,8937275002,"Senior Threat Research Engineer, Security Factory: Threat Research","Remote, Israel; Remote, Poland; Remote, United Kingdom",,2026-11-24T06:10:33-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8937275002,greenhouse
 GitLab,8973337002,"Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)","Remote, Canada",,2026-12-04T17:23:46-05:00,first_published,https://job-boards.greenhouse.io/gitlab/jobs/8973337002,greenhouse
@@ -339,6 +339,7 @@ SafetyWing,602218,Platform Business Partner,Remote,remote,,pinpoint_no_publish_t
 SafetyWing,603136,Head of Strategic Finance,Remote,remote,2026-10-20T10:53:50+01:00,jsonld_datePosted,https://safetywing.pinpointhq.com/en/postings/71defea2-ed47-46fb-ac49-6d06bf652c77,pinpoint
 SafetyWing,614846,Global B2B Insurance Partner,Remote,remote,,pinpoint_no_publish_time,https://safetywing.pinpointhq.com/en/postings/68ac094b-9225-4a83-85eb-b9e181ef9d03,pinpoint
 SafetyWing,631656,"Strategy & Operations Intern, SafetyWing Startups",Remote,remote,2026-12-04T13:10:06+00:00,jsonld_datePosted,https://safetywing.pinpointhq.com/en/postings/b3f54faa-c9a0-415a-96c0-89a6342f3df7,pinpoint
+SafetyWing,634344,Marketing Copywriter,Remote,remote,,pinpoint_no_publish_time,https://safetywing.pinpointhq.com/en/postings/73c722c0-e4e3-4536-b8c0-5f05fe4c96c2,pinpoint
 ScaleMath,7e8188f0-ced8-47f2-acad-2515fd7df688,Future Opportunities: Content Specialist,Global,Remote,2023-09-09T13:38:42.287+00:00,last_published,https://jobs.ashbyhq.com/scalemath/7e8188f0-ced8-47f2-acad-2515fd7df688,discovered ashby:scalemath
 ScaleMath,d34fb25c-e70e-48d7-adf7-2986b23dbef8,Future Opportunities: Technical Content Specialist,Global,Remote,2025-02-25T18:31:02.250+00:00,last_published,https://jobs.ashbyhq.com/scalemath/d34fb25c-e70e-48d7-adf7-2986b23dbef8,discovered ashby:scalemath
 ScaleMath,ad4db516-6a7f-431b-a3fb-7bde01a429c6,Video Editor & Motion Designer,Philippines,Remote,2026-02-05T17:36:13.849+00:00,last_published,https://jobs.ashbyhq.com/scalemath/ad4db516-6a7f-431b-a3fb-7bde01a429c6,discovered ashby:scalemath
@@ -354,7 +355,6 @@ Sporty Group,5042667101,Data Project Manager,EMEA,,2026-11-23T05:11:42-05:00,fir
 Sporty Group,4911824101,"Data Scientist (Europe, Asia)",Global - Remote,,2026-06-29T10:16:03-04:00,first_published,https://job-boards.eu.greenhouse.io/sportygroup/jobs/4911824101,greenhouse
 Sporty Group,5044500101,Facilities Manager - Sporty Group (Onsite),Cape Town,,2026-11-23T08:42:15-05:00,first_published,https://job-boards.eu.greenhouse.io/sportygroup/jobs/5044500101,greenhouse
 Sporty Group,4969045101,Finance Controller / Internal Auditor (Hybrid),Cape Town,,2026-09-08T05:40:41-04:00,first_published,https://job-boards.eu.greenhouse.io/sportygroup/jobs/4969045101,greenhouse
-Sporty Group,4937176101,Frontend Engineering Team Lead - MarTech,Europe - Remote,,2026-07-28T05:07:18-04:00,first_published,https://job-boards.eu.greenhouse.io/sportygroup/jobs/4937176101,greenhouse
 Sporty Group,5041600101,Full-Stack Engineer ,EMEA,,2026-11-23T10:37:44-05:00,first_published,https://job-boards.eu.greenhouse.io/sportygroup/jobs/5041600101,greenhouse
 Sporty Group,5056284101,Information Security Lead,EMEA,,2026-12-01T10:58:20-05:00,first_published,https://job-boards.eu.greenhouse.io/sportygroup/jobs/5056284101,greenhouse
 Sporty Group,4903090101,Interested in working for Sporty?,GLOBAL,,2026-06-18T21:02:31-04:00,first_published,https://job-boards.eu.greenhouse.io/sportygroup/jobs/4903090101,greenhouse
@@ -370,12 +370,13 @@ Sporty Group,4724823101,"Operations Manager, Payments",EMEA,,2025-12-08T06:26:32
 Sporty Group,4745490101,SA Customer Success Associate,"Mbombela, Mpumalanga",,2025-12-29T09:28:12-05:00,first_published,https://job-boards.eu.greenhouse.io/sportygroup/jobs/4745490101,greenhouse
 Sporty Group,5003367101,Senior Commercial Talent Acquisition Specialist,EMEA - Remote,,2026-10-14T05:08:01-04:00,first_published,https://job-boards.eu.greenhouse.io/sportygroup/jobs/5003367101,greenhouse
 Sporty Group,5008715101,Senior VIP Account Manager (Hybrid),Cape Town,,2026-10-18T11:18:17-04:00,first_published,https://job-boards.eu.greenhouse.io/sportygroup/jobs/5008715101,greenhouse
-Sporty Group,4969151101,SEO Site Manager,Europe - Remote,,2026-09-11T10:55:19-04:00,first_published,https://job-boards.eu.greenhouse.io/sportygroup/jobs/4969151101,greenhouse
 Sporty Group,4969385101,SEO Site Manager,AFRICA; Europe - Remote,,2026-09-11T10:55:31-04:00,first_published,https://job-boards.eu.greenhouse.io/sportygroup/jobs/4969385101,greenhouse
+Sporty Group,4969151101,SEO Site Manager,Europe - Remote,,2026-09-11T10:55:19-04:00,first_published,https://job-boards.eu.greenhouse.io/sportygroup/jobs/4969151101,greenhouse
 Sporty Group,4923404101,Site Reliability Engineer,EMEA,,2026-07-09T10:44:00-04:00,first_published,https://job-boards.eu.greenhouse.io/sportygroup/jobs/4923404101,greenhouse
 Sporty Group,5006431101,Social Media Lead - SportyTV & Sports Media Brands,Madrid,,2026-10-15T14:04:41-04:00,first_published,https://job-boards.eu.greenhouse.io/sportygroup/jobs/5006431101,greenhouse
 Sporty Group,5049685101,User Acquisition Manager,EMEA,,2026-11-27T07:10:29-05:00,first_published,https://job-boards.eu.greenhouse.io/sportygroup/jobs/5049685101,greenhouse
 Sporty Group,4725271101,Weekend Backend Engineer,Global - Remote,,2025-12-08T09:32:17-05:00,first_published,https://job-boards.eu.greenhouse.io/sportygroup/jobs/4725271101,greenhouse
+Sporty Group,4747815101,Weekend Site Reliability Engineer,LATAM - Remote,,2026-01-06T09:50:15-05:00,first_published,https://job-boards.eu.greenhouse.io/sportygroup/jobs/4747815101,greenhouse
 Sporty Group,4753786101,ZA Operations Associate- Night Shift,Cape Town,,2026-04-01T04:29:55-04:00,first_published,https://job-boards.eu.greenhouse.io/sportygroup/jobs/4753786101,greenhouse
 TestGorilla,4a5f56ac-8b6d-4465-8da5-9b3bc1990ddf,Account Executive (SMB) - EMEA - Future opportunities,EMEA+ Time Zone (UTC 0:00~UTC+08:00),Remote,2026-07-07T10:45:05.494+00:00,last_published,https://jobs.ashbyhq.com/testgorilla/4a5f56ac-8b6d-4465-8da5-9b3bc1990ddf,discovered ashby:testgorilla
 TestGorilla,c0ac7ba5-c016-44b2-b19e-c5b2a9cd85b9,Customer Success Advisor - Renewals,Americas Time Zone (UTC -07:00 ~ UTC-04:00),Remote,2026-10-29T16:43:45.798+00:00,last_published,https://jobs.ashbyhq.com/testgorilla/c0ac7ba5-c016-44b2-b19e-c5b2a9cd85b9,discovered ashby:testgorilla
@@ -394,17 +395,16 @@ Zyte,A156706F4F,AI Product Manager - Remote,,Remote,2026-12-02,workable_publishe
 Zyte,A156706F4F,AI Product Manager - Remote,,Remote,2026-12-02,workable_published_if_available,https://apply.workable.com/j/A156706F4F,workable
 Zyte,A156706F4F,AI Product Manager - Remote,,Remote,2026-12-02,workable_published_if_available,https://apply.workable.com/j/A156706F4F,workable
 Zyte,3D838DDD34,AI Tooling Engineer - Remote,,Remote,2026-10-20,workable_published_if_available,https://apply.workable.com/j/3D838DDD34,workable
-Zyte,F04C00786F,Data QA Engineer - Remote,,Remote,2026-11-12,workable_published_if_available,https://apply.workable.com/j/F04C00786F,workable
-Zyte,F04C00786F,Data QA Engineer - Remote,,Remote,2026-11-12,workable_published_if_available,https://apply.workable.com/j/F04C00786F,workable
 Zyte,81A373BCBA,Events Manager - Remote,,Remote,2026-10-19,workable_published_if_available,https://apply.workable.com/j/81A373BCBA,workable
-Zyte,BD4CC701D5,"Product Lead, Self-Serve Growth - Remote",,Remote,2026-11-10,workable_published_if_available,https://apply.workable.com/j/BD4CC701D5,workable
 Zyte,52959A82ED,Quality Engineer (Automation & AI) - Remote,,Remote,2026-10-01,workable_published_if_available,https://apply.workable.com/j/52959A82ED,workable
 Zyte,44E3DF4158,Senior Product Growth Manager - Remote,,Remote,2026-09-21,workable_published_if_available,https://apply.workable.com/j/44E3DF4158,workable
-Zyte,1F2B19FD9A,"Senior Product Manager, Self-Serve - Remote",,Remote,2026-11-16,workable_published_if_available,https://apply.workable.com/j/1F2B19FD9A,workable
 Zyte,CAC9E26ACC,Senior Reverse Engineer - Remote,,Remote,2026-07-28,workable_published_if_available,https://apply.workable.com/j/CAC9E26ACC,workable
 Zyte,0AB11C5FD9,Senior Reverse Engineer - Remote,,Remote,2026-07-28,workable_published_if_available,https://apply.workable.com/j/0AB11C5FD9,workable
 Zyte,3F8816489D,Senior Reverse Engineer - Remote,,Remote,2026-09-23,workable_published_if_available,https://apply.workable.com/j/3F8816489D,workable
 Zyte,FCAD2FBBE9,Senior Reverse Engineer - Remote,,Remote,2026-09-23,workable_published_if_available,https://apply.workable.com/j/FCAD2FBBE9,workable
+Zyte,74CC6F3EA2,Senior SecOps Engineer,,Remote,2026-12-09,workable_published_if_available,https://apply.workable.com/j/74CC6F3EA2,workable
+Zyte,74CC6F3EA2,Senior SecOps Engineer,,Remote,2026-12-09,workable_published_if_available,https://apply.workable.com/j/74CC6F3EA2,workable
+Zyte,74CC6F3EA2,Senior SecOps Engineer,,Remote,2026-12-09,workable_published_if_available,https://apply.workable.com/j/74CC6F3EA2,workable
 Zyte,285276D0DE,Software Engineer (Edge - Devices & Mobile) - Remote,,Remote,2026-11-02,workable_published_if_available,https://apply.workable.com/j/285276D0DE,workable
 Zyte,67E54DCBCC,Software Engineer (Edge - Devices & Mobile) - Remote,,Remote,2026-11-02,workable_published_if_available,https://apply.workable.com/j/67E54DCBCC,workable
 Zyte,C5A2885DB9,Software Engineer (Edge - Networking & Fleet) - Remote,,Remote,2026-11-02,workable_published_if_available,https://apply.workable.com/j/C5A2885DB9,workable
