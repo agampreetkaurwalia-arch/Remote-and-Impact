@@ -11,14 +11,13 @@ MailerLite,NEEDS_ADAPTER,No readable job listings. ,https://www.mailerlite.com/j
 MeetEdgar,NEEDS_ADAPTER,No readable job listings. ,https://meetedgar.com/careers/
 Modash,NEEDS_ADAPTER,"1 job detail links visible, but no usable postings/dates. ",https://www.modash.io/careers
 Namecheap,ERROR,careers: HTTPError: HTTP Error 403: Forbidden,https://www.namecheap.com/careers/
-Pitch,NEEDS_ADAPTER,No readable job listings. ,https://pitch.com/jobs
+Pitch,NEEDS_ADAPTER,No readable job listings. workable:j HTTPError,https://pitch.com/jobs
 Plus,NEEDS_ADAPTER,No readable job listings. ,https://plusai.com/careers
 Podia,ERROR,careers: HTTPError: HTTP Error 404: Not Found,https://www.podia.com/careers
 Scalerrs,NEEDS_ADAPTER,"2 job detail links visible, but no usable postings/dates. ",https://www.scalerrs.co/careers
 Shogun,NEEDS_ADAPTER,No readable job listings. ,https://getshogun.com/careers
 SimpleTexting,NEEDS_ADAPTER,No readable job listings. ,https://simpletexting.com/careers/
 Smile,NEEDS_ADAPTER,No readable job listings. ,https://smile.io/careers
-Springworks,NEEDS_ADAPTER,No readable job listings. ,https://springworks.goodfit.so/
 Storylane,NEEDS_ADAPTER,No readable job listings. ,https://www.storylane.io/careers
 The Shelf,NEEDS_ADAPTER,No readable job listings. ,https://www.theshelf.com/careers
 tl;dv,ERROR,careers: HTTPError: HTTP Error 404: Not Found,https://tldv.io/careers/
