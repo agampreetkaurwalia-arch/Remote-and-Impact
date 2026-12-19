@@ -8,7 +8,7 @@ Chili Piper,OK,ashby,3,0,,https://jobs.ashbyhq.com/chilipiper,0,0,0
 Constructor,OK,ashby,37,0,,https://jobs.ashbyhq.com/constructor,3,0,0
 Contra,OK,discovered ashby:contra,7,0,,https://contra.com/careers,2,0,0
 Doist,EMPTY,workable,0,0,ATS listing returned zero published jobs,https://apply.workable.com/doist/,0,0,0
-DuckDuckGo,OK,ashby,6,0,,https://jobs.ashbyhq.com/duck-duck-go,1,0,0
+DuckDuckGo,OK,ashby,8,0,,https://jobs.ashbyhq.com/duck-duck-go,1,0,0
 Float,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://www.float.com/careers,0,0,0
 Ghost,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://careers.ghost.org/,0,0,0
 GitLab,DEGRADED,greenhouse,228,0,22 candidate detail requests skipped (12 per-board cap),https://job-boards.greenhouse.io/gitlab,37,2,2
