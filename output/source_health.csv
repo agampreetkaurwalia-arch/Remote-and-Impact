@@ -11,7 +11,7 @@ Doist,EMPTY,workable,0,0,ATS listing returned zero published jobs,https://apply.
 DuckDuckGo,OK,ashby,7,0,,https://jobs.ashbyhq.com/duck-duck-go,0,0,0
 Float,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://www.float.com/careers,0,0,0
 Ghost,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://careers.ghost.org/,0,0,0
-GitLab,DEGRADED,greenhouse,229,0,24 candidate detail requests skipped (12 per-board cap),https://job-boards.greenhouse.io/gitlab,39,2,2
+GitLab,DEGRADED,greenhouse,230,0,25 candidate detail requests skipped (12 per-board cap),https://job-boards.greenhouse.io/gitlab,40,2,2
 Groove,ERROR,website,0,0,careers: HTTPError: HTTP Error 404: Not Found,https://www.groovehq.com/careers,0,0,0
 Kinsta,OK,lever,4,0,,https://jobs.lever.co/kinsta,0,0,0
 Kit,OK,ashby,6,0,,https://jobs.ashbyhq.com/kit,0,0,0
@@ -23,7 +23,7 @@ MeetEdgar,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://meetedgar
 Modash,NEEDS_ADAPTER,website,0,0,"1 job detail links visible, but no usable postings/dates. ",https://www.modash.io/careers,0,0,0
 Namecheap,ERROR,website,0,0,careers: HTTPError: HTTP Error 403: Forbidden,https://www.namecheap.com/careers/,0,0,0
 Omniscient Digital,OK,discovered ashby:omniscient,7,0,,https://beomniscient.com/careers/,3,0,0
-Panopto,OK,discovered lever:panopto,12,0,,https://www.panopto.com/company/careers/,0,0,0
+Panopto,OK,discovered lever:panopto,11,0,,https://www.panopto.com/company/careers/,0,0,0
 Pitch,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://pitch.com/jobs,0,0,0
 Plus,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://plusai.com/careers,0,0,0
 Podia,ERROR,website,0,0,careers: HTTPError: HTTP Error 404: Not Found,https://www.podia.com/careers,0,0,0
@@ -33,7 +33,7 @@ ScaleMath,OK,discovered ashby:scalemath,4,0,,https://scalemath.com/careers/,0,0,
 Scalerrs,NEEDS_ADAPTER,website,0,0,"2 job detail links visible, but no usable postings/dates. ",https://www.scalerrs.co/careers,0,0,0
 Shogun,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://getshogun.com/careers,0,0,0
 SimpleTexting,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://simpletexting.com/careers/,0,0,0
-Smile,ERROR,website,0,0,careers: HTTPError: HTTP Error 403: Forbidden,https://smile.io/careers,0,0,0
+Smile,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://smile.io/careers,0,0,0
 Sporty Group,OK,greenhouse,38,0,,https://job-boards.greenhouse.io/sportygroup,1,0,0
 Springworks,OK,job-page JSON-LD,1,0,,https://springworks.goodfit.so/,1,0,0
 Storylane,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://www.storylane.io/careers,0,0,0
