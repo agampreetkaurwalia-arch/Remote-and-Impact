@@ -1,7 +1,9 @@
 Company,Status,Error / limitation,Careers
 Arkency,ERROR,careers: HTTPError: HTTP Error 404: Not Found,https://arkency.com/careers
 Automattic,ERROR,greenhouse: HTTPError: HTTP Error 404: Not Found; careers: HTTPError: HTTP Error 404: Not Found,https://job-boards.greenhouse.io/automatticcareers
+Awesome Motive,NEEDS_ADAPTER,No readable job listings. workable:awesomemotive HTTPError,https://awesomemotive.com/careers/
 Buffer,NEEDS_ADAPTER,No readable job listings. ,https://buffer.com/journey
+Doist,NEEDS_ADAPTER,No readable job listings. workable: HTTPError: HTTP Error 429: Too Many Requests,https://apply.workable.com/doist/
 Float,NEEDS_ADAPTER,No readable job listings. ,https://www.float.com/careers
 Ghost,NEEDS_ADAPTER,No readable job listings. ,https://careers.ghost.org/
 Groove,ERROR,careers: HTTPError: HTTP Error 404: Not Found,https://www.groovehq.com/careers
@@ -24,3 +26,4 @@ The Shelf,NEEDS_ADAPTER,No readable job listings. ,https://www.theshelf.com/care
 tl;dv,ERROR,careers: HTTPError: HTTP Error 404: Not Found,https://tldv.io/careers/
 Toggl,NEEDS_ADAPTER,No readable job listings. ashby: HTTPError: HTTP Error 404: Not Found,https://jobs.ashbyhq.com/toggl
 Tortuga,NEEDS_ADAPTER,No readable job listings. ,https://www.tortugabackpacks.com/pages/jobs
+Zyte,NEEDS_ADAPTER,No readable job listings. workable: HTTPError: HTTP Error 429: Too Many Requests,https://apply.workable.com/zyte/
