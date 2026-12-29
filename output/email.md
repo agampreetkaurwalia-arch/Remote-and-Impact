@@ -1,4 +1,4 @@
-# Remote Anywhere Radar — 29 Dec 2026, 03:30 PM IST
+# Remote Anywhere Radar — 30 Dec 2026, 03:04 AM IST
 
 | Company | Role | Posted within 24 hours | Work location |
 |---|---|---|---|

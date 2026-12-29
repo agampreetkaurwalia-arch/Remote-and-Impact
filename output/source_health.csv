@@ -5,7 +5,7 @@ Automattic,ERROR,greenhouse,0,0,greenhouse: HTTPError: HTTP Error 404: Not Found
 Awesome Motive,OK,discovered workable:awesomemotive,3,0,,https://awesomemotive.com/careers/,0,0,0
 Buffer,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://buffer.com/journey,0,0,0
 Chili Piper,OK,ashby,2,0,,https://jobs.ashbyhq.com/chilipiper,0,0,0
-Constructor,OK,ashby,36,0,,https://jobs.ashbyhq.com/constructor,5,0,0
+Constructor,OK,ashby,37,0,,https://jobs.ashbyhq.com/constructor,5,0,0
 Contra,OK,discovered ashby:contra,7,0,,https://contra.com/careers,2,0,0
 Doist,EMPTY,workable,0,0,ATS listing returned zero published jobs,https://apply.workable.com/doist/,0,0,0
 DuckDuckGo,OK,ashby,7,0,,https://jobs.ashbyhq.com/duck-duck-go,0,0,0
@@ -44,7 +44,7 @@ Toggl,NEEDS_ADAPTER,website,0,0,No readable job listings. ashby: HTTPError: HTTP
 Tortuga,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://www.tortugabackpacks.com/pages/jobs,0,0,0
 Whereby,EMPTY,lever,0,0,ATS listing returned zero published jobs,https://jobs.lever.co/whereby,0,0,0
 YNAB,OK,pinpoint,1,0,,https://ynab.pinpointhq.com/,0,0,0
-Zapier,OK,ashby,2,0,,https://jobs.ashbyhq.com/zapier,0,0,0
+Zapier,OK,ashby,1,0,,https://jobs.ashbyhq.com/zapier,0,0,0
 Zyte,OK,workable,22,0,,https://apply.workable.com/zyte/,0,0,0
 Fingerprint,OK,greenhouse,9,0,,https://job-boards.greenhouse.io/fingerprint,0,0,0
 Strike,OK,greenhouse,4,0,,https://job-boards.greenhouse.io/strike,0,0,0
