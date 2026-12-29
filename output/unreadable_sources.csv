@@ -7,7 +7,7 @@ Ghost,NEEDS_ADAPTER,No readable job listings. ,https://careers.ghost.org/
 Groove,ERROR,careers: HTTPError: HTTP Error 404: Not Found,https://www.groovehq.com/careers
 Liveblocks,ERROR,careers: HTTPError: HTTP Error 404: Not Found,https://join.team/liveblocks
 Mailbird,NEEDS_ADAPTER,No readable job listings. ,https://careers.getmailbird.com/
-MailerLite,NEEDS_ADAPTER,No readable job listings. ,https://www.mailerlite.com/jobs
+MailerLite,NEEDS_ADAPTER,"1 job detail links visible, but no usable postings/dates. ",https://www.mailerlite.com/jobs
 MeetEdgar,NEEDS_ADAPTER,No readable job listings. ,https://meetedgar.com/careers/
 Modash,NEEDS_ADAPTER,"1 job detail links visible, but no usable postings/dates. ",https://www.modash.io/careers
 Namecheap,ERROR,careers: HTTPError: HTTP Error 403: Forbidden,https://www.namecheap.com/careers/

@@ -18,7 +18,7 @@ Kit,OK,ashby,6,0,,https://jobs.ashbyhq.com/kit,0,0,0
 John Snow Labs,OK,smartrecruiters,11,0,,https://careers.smartrecruiters.com/JohnSnowLabs,1,0,0
 Liveblocks,ERROR,website,0,0,careers: HTTPError: HTTP Error 404: Not Found,https://join.team/liveblocks,0,0,0
 Mailbird,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://careers.getmailbird.com/,0,0,0
-MailerLite,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://www.mailerlite.com/jobs,0,0,0
+MailerLite,NEEDS_ADAPTER,website,0,0,"1 job detail links visible, but no usable postings/dates. ",https://www.mailerlite.com/jobs,0,0,0
 MeetEdgar,NEEDS_ADAPTER,website,0,0,No readable job listings. ,https://meetedgar.com/careers/,0,0,0
 Modash,NEEDS_ADAPTER,website,0,0,"1 job detail links visible, but no usable postings/dates. ",https://www.modash.io/careers,0,0,0
 Namecheap,ERROR,website,0,0,careers: HTTPError: HTTP Error 403: Forbidden,https://www.namecheap.com/careers/,0,0,0
