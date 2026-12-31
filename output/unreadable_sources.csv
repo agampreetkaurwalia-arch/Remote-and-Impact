@@ -17,10 +17,10 @@ Podia,ERROR,careers: HTTPError: HTTP Error 404: Not Found,https://www.podia.com/
 Scalerrs,NEEDS_ADAPTER,"2 job detail links visible, but no usable postings/dates. ",https://www.scalerrs.co/careers
 Shogun,NEEDS_ADAPTER,No readable job listings. ,https://getshogun.com/careers
 SimpleTexting,NEEDS_ADAPTER,No readable job listings. ,https://simpletexting.com/careers/
-Smile,NEEDS_ADAPTER,No readable job listings. ,https://smile.io/careers
+Smile,ERROR,careers: HTTPError: HTTP Error 403: Forbidden,https://smile.io/careers
 Springworks,NEEDS_ADAPTER,No readable job listings. ,https://springworks.goodfit.so/
 Storylane,NEEDS_ADAPTER,No readable job listings. ,https://www.storylane.io/careers
-The Shelf,NEEDS_ADAPTER,No readable job listings. ,https://www.theshelf.com/careers
+The Shelf,ERROR,careers: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>,https://www.theshelf.com/careers
 tl;dv,ERROR,careers: HTTPError: HTTP Error 404: Not Found,https://tldv.io/careers/
 Toggl,NEEDS_ADAPTER,No readable job listings. ashby: HTTPError: HTTP Error 404: Not Found,https://jobs.ashbyhq.com/toggl
 Tortuga,NEEDS_ADAPTER,No readable job listings. ,https://www.tortugabackpacks.com/pages/jobs
