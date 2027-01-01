@@ -1,10 +1,9 @@
 Company,Status,Error / limitation,Careers
 Arkency,ERROR,careers: HTTPError: HTTP Error 404: Not Found,https://arkency.com/careers
-Automattic,ERROR,greenhouse: HTTPError: HTTP Error 429: Too Many Requests; careers: HTTPError: HTTP Error 404: Not Found,https://job-boards.greenhouse.io/automatticcareers
+Automattic,ERROR,greenhouse: HTTPError: HTTP Error 404: Not Found; careers: HTTPError: HTTP Error 404: Not Found,https://job-boards.greenhouse.io/automatticcareers
 Buffer,NEEDS_ADAPTER,No readable job listings. ,https://buffer.com/journey
 Float,NEEDS_ADAPTER,No readable job listings. ,https://www.float.com/careers
 Ghost,NEEDS_ADAPTER,No readable job listings. ,https://careers.ghost.org/
-GitLab,NEEDS_ADAPTER,"2 job detail links visible, but no usable postings/dates. greenhouse: HTTPError: HTTP Error 429: Too Many Requests",https://job-boards.greenhouse.io/gitlab
 Groove,ERROR,careers: HTTPError: HTTP Error 404: Not Found,https://www.groovehq.com/careers
 Liveblocks,ERROR,careers: HTTPError: HTTP Error 404: Not Found,https://join.team/liveblocks
 Mailbird,NEEDS_ADAPTER,No readable job listings. ,https://careers.getmailbird.com/
@@ -15,19 +14,13 @@ Namecheap,ERROR,careers: HTTPError: HTTP Error 403: Forbidden,https://www.namech
 Pitch,NEEDS_ADAPTER,No readable job listings. ,https://pitch.com/jobs
 Plus,NEEDS_ADAPTER,No readable job listings. ,https://plusai.com/careers
 Podia,ERROR,careers: HTTPError: HTTP Error 404: Not Found,https://www.podia.com/careers
-Remote,NEEDS_ADAPTER,No readable job listings. greenhouse: HTTPError: HTTP Error 429: Too Many Requests,https://job-boards.greenhouse.io/remotecom
 Scalerrs,NEEDS_ADAPTER,"2 job detail links visible, but no usable postings/dates. ",https://www.scalerrs.co/careers
 Shogun,NEEDS_ADAPTER,No readable job listings. ,https://getshogun.com/careers
 SimpleTexting,NEEDS_ADAPTER,No readable job listings. ,https://simpletexting.com/careers/
 Smile,NEEDS_ADAPTER,No readable job listings. ,https://smile.io/careers
-Sporty Group,NEEDS_ADAPTER,No readable job listings. greenhouse: HTTPError: HTTP Error 429: Too Many Requests,https://job-boards.greenhouse.io/sportygroup
 Springworks,NEEDS_ADAPTER,No readable job listings. ,https://springworks.goodfit.so/
 Storylane,NEEDS_ADAPTER,No readable job listings. ,https://www.storylane.io/careers
 The Shelf,ERROR,careers: URLError: <urlopen error [Errno 111] Connection refused>,https://www.theshelf.com/careers
 tl;dv,ERROR,careers: HTTPError: HTTP Error 404: Not Found,https://tldv.io/careers/
 Toggl,NEEDS_ADAPTER,No readable job listings. ashby: HTTPError: HTTP Error 404: Not Found,https://jobs.ashbyhq.com/toggl
 Tortuga,NEEDS_ADAPTER,No readable job listings. ,https://www.tortugabackpacks.com/pages/jobs
-Fingerprint,NEEDS_ADAPTER,No readable job listings. greenhouse: HTTPError: HTTP Error 429: Too Many Requests,https://job-boards.greenhouse.io/fingerprint
-Strike,NEEDS_ADAPTER,No readable job listings. greenhouse: HTTPError: HTTP Error 429: Too Many Requests,https://job-boards.greenhouse.io/strike
-Brave,NEEDS_ADAPTER,No readable job listings. greenhouse: HTTPError: HTTP Error 429: Too Many Requests,https://job-boards.greenhouse.io/brave
-Alpaca,NEEDS_ADAPTER,"2 job detail links visible, but no usable postings/dates. greenhouse: HTTPError: HTTP Error 429: Too Many Requests",https://job-boards.greenhouse.io/alpaca
